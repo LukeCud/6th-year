@@ -1,0 +1,33 @@
+#Question 16(a)
+#Luke Cuddy
+
+from random import choice
+
+fruits = ['apple','cherry','orange']
+
+fruitInp = input("Enter a fruit: ")
+
+
+fruits.append(fruitInp)
+
+print("the list of four fruits is:", fruits)
+
+nominate = input("Enter your winning fruit: ")
+while nominate not in fruits:
+    print("Not in options")
+    nominate = input("Enter a fruit: ")
+print("the fruit you selected is:", nominate)
+
+random_fruit_1 = choice(fruits)
+random_fruit_2 = choice(fruits)
+random_fruit_3 = choice(fruits)
+
+print(random_fruit_1,random_fruit_2,random_fruit_3)
+
+notIt = 1
+
+        
+while random_fruit_1 == random_fruit_2 and random_fruit_1 == random_fruit_3 and random_fruit_1 == nominate:
+    print("winner after", notIt, "tries")
+else:
+    notIt = notIt + 1
