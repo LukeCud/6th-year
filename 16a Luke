@@ -1,0 +1,41 @@
+# #Question 16(a)
+# #Luke Cuddy
+from random import choice
+
+fruits =['apple','cherry','orange']
+# 
+# 
+# random_fruit_1 = choice(fruits)
+# #ii
+# random_fruit_2 = choice(fruits)
+# random_fruit_3 = choice(fruits)
+# 
+# #i
+# print("Random fruit 1:",random_fruit_1)
+# print("Random fruit 2:",random_fruit_2)
+# print("Random fruit 3:",random_fruit_3)
+# #iii
+# print("First fruit is",random_fruit_1)
+# #iv
+# if random_fruit_1 == random_fruit_2:
+#     print("The first pair match")
+# 
+# #v
+# if random_fruit_1 == random_fruit_2 and random_fruit_1 ==("cherry"):
+#     print("The first pair are cherries")
+# elif random_fruit_1 == random_fruit_2 and random_fruit_1 ==("orange"):
+#     print("The first pair are oranges")
+# elif random_fruit_1 == random_fruit_2 and random_fruit_1 ==("apple"):
+#     print("The first pair are apples")
+# 
+# #vi
+if random_fruit_1 == random_fruit_2 or random_fruit_1 == random_fruit_3 or random_fruit_3 == random_fruit_2:
+    print("Matching Pair")
+#vii
+random = []
+for i in range(100):
+    random_fruit_4 = choice(fruits)
+    random.append(random_fruit_4)
+    
+for i in range(len(fruits)):
+    print(fruits[i], random.count(fruits[i]))
