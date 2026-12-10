@@ -1,0 +1,47 @@
+Part A:
+print("Welcome to my feedback tracker")
+counter = -1
+ratings = []
+#(i)
+while counter < 4:
+    rating_input = int(input("Input a number between 1 and 5: "))
+    ratings.append(rating_input)
+    counter += 1
+#(iv)
+    if rating_input < 1:
+        ratings.remove(ratings[counter-1])
+    elif rating_input > 5:
+        ratings.remove(ratings[counter-1])
+    
+print("The list of ratings is",ratings)
+#(ii)
+
+# average_value = (ratings[0]+ratings[1]+ratings[2]+ratings[3]+ratings[4]) / 5
+#     
+# print("The average rating of the list was: ",average_value)
+#(iii)
+five_star = ratings.count(5)
+print("The number of 5 star ratings was: ",five_star)
+
+
+
+
+
+Part B:
+
+pos_rev = []
+neg_rev = []
+user_inp = int(input("Enter your review: "))
+while user_inp != ("done"):
+    user_inp = int(input("Enter your review: "))
+    if user_inp <3:
+        neg_rev.append(user_inp)
+    elif user_inp >3:
+        pos_rev.append(user_inp)
+    elif user_inp == ("done"):
+        print(neg_rev)
+        print(neg_rev)
+        exit()
+
+
+
